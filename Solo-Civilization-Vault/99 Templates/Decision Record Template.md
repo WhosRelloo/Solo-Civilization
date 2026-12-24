@@ -1,8 +1,8 @@
 ---
 type: decision
-id: DR-{{date}}
+id: "DR-{{date}}"
 status: proposed
-updated: {{date}}
+updated: "{{date}}"
 tags: [decision]
 ---
 

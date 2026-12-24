@@ -4,7 +4,7 @@ title: "{{title}}"
 url: 
 author: 
 published: 
-accessed: {{date}}
+accessed: "{{date}}"
 reliability: medium
 tags: [source]
 ---

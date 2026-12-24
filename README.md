@@ -10,7 +10,7 @@ Hunters awaken. Gates tear open. Monsters spill into the world. Players gather, 
 
 ![Solo Civilization cover](docs/img/cover-banner.jpg)
 
-**Current stage:** Stage 1 — Design (Design Gate v1.0 approved for drafting, repo structure live). The game has not been built in Roblox Studio yet.
+**Current stage:** Stage 1 — Identity + Design Gate (active). Design Gate v1.0 written, repo structure live. The game has not been built in Roblox Studio yet.
 
 ## Repository map
 

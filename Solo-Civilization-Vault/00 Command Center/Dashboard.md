@@ -35,8 +35,7 @@ Comparable games researched ................ 10 games
 Deep studies (full notes) .................. 9
 Design principles extracted ................ 14
 Original systems proposed .................. 12
-Locked design decisions (Design Gate v1.0) . 12
-Design decisions approved .................. 12  (Stage 1)
+Design decisions drafted in Design Gate v1.0  12  (ready for owner review)
 Game code written .......................... 0  (no Studio changes yet)
 ```
 

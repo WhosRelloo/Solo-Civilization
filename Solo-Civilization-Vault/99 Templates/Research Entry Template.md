@@ -1,6 +1,6 @@
 ---
 type: log-entry
-date: {{date}}
+date: "{{date}}"
 tags: [research]
 ---
 

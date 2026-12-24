@@ -4,7 +4,7 @@ system: "{{title}}"
 stage: 
 status: spec-draft
 pillar: 
-updated: {{date}}
+updated: "{{date}}"
 tags: [spec]
 ---
 

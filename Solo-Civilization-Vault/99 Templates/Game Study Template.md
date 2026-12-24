@@ -6,7 +6,7 @@ place_id:
 universe_id: 
 stage: 0
 status: draft
-updated: {{date}}
+updated: "{{date}}"
 tags: [game-study]
 ---
 

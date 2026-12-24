@@ -100,7 +100,7 @@ Nomads who leave keep their skills and can join another settlement or work as an
 - [x] Roadmap (`docs/Roadmap.md`) and [[05 Design/Roadmap]]
 - [x] Repo structure like Nightmare Highschool
 - [x] Vault checked in Obsidian, banner, canvas rebuilt
-- [ ] Phase 1 system spec (`docs/World-and-Survival.md`)
+- [x] Phase 1 system spec (`docs/World-and-Survival.md`) — [[05 Design/Phase 1 - World and Survival|vault summary]]
 - [ ] Phase 2 system spec (`docs/Gathering-and-Inventory.md`)
 
 ## 11. Open questions for later specs

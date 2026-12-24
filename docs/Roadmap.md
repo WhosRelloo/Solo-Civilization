@@ -11,9 +11,9 @@
 | Game overview and system map | ✅ | `docs/Game-Design.md` |
 | Nightmare Highschool-style repo structure | ✅ | `README.md`, `CHANGELOG.md`, `CLAUDE.md`, `docs/`, `tools/`, `art/`, `updates/discord/` |
 | Vault updated to Stage 1 + cover banner + canvas cleaned | ✅ | `Solo-Civilization-Vault/` |
-| **Next:** Phase 1 system spec | ⏳ | `docs/World-and-Survival.md` |
-| **Next:** Phase 2 system spec | ⏳ | `docs/Gathering-and-Inventory.md` |
-| **Next:** first grey-box build in Roblox Studio + test note | ⏳ | `tools/world-foundation/REPORT.md`, `docs/Implementation-Status.md` |
+| Phase 1 system spec — World and Survival | ✅ 2026-12-24 | `docs/World-and-Survival.md` |
+| **Next:** Phase 2 system spec — Gathering and Inventory | ⏳ | `docs/Gathering-and-Inventory.md` |
+| **Next:** Studio place audit + first grey-box build + test note | ⏳ | `tools/world-foundation/REPORT.md`, `docs/Implementation-Status.md` |
 
 **Stage 1 exit:** design gate approved and the Phase 1–2 specs are ready to build. No gameplay code before the Phase 1 spec exists.
 

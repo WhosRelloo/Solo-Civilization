@@ -7,6 +7,12 @@ tags: [changelog]
 # 🗂 CHANGELOG (vault)
 Newest first. This tracks the **vault**, not the game. Game changes live in the repo `CHANGELOG.md`.
 
+## 2026-12-24 — v0.3.0 — Phase 1 system spec
+
+- 📜 Wrote the Phase 1 system spec: `docs/World-and-Survival.md` v0.1.0 (spawn, 6 map regions, survival stats, year clock/weather, campfire, death and respawn, first-minute chain, server authority/data, UI, performance budget, tests T01–T16).
+- 🧱 Added vault summary [[05 Design/Phase 1 - World and Survival]] with key numbers, declared deviations from the Design Gate, and the owner review checklist.
+- 📊 Updated [[00 Command Center/Dashboard|Dashboard]], [[00 Command Center/Progress Tracker|Progress Tracker]], [[00 Command Center/Open Questions|Open Questions]], [[00 Command Center/Research Log|Research Log]], [[START HERE]], and the Research Map canvas.
+
 ## 2026-12-24 — v0.2.1 — Render fixes
 
 - Hid inline properties in documents (`app.json`) so the cover banner, title and callouts sit at the top. Properties stay in the data and sidebar.

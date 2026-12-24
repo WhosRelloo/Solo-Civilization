@@ -116,7 +116,7 @@ World foundation and survival; gathering and crafting; persistent physical settl
 - [x] Roadmap and stage tracker (`docs/Roadmap.md`)
 - [x] Nightmare Highschool-style repo structure (`README.md`, `CHANGELOG.md`, `CLAUDE.md`, `docs/`, `tools/`, `art/`, `updates/discord/`)
 - [x] Vault updated to Stage 1 with the approved design gate
-- [ ] Phase 1 system spec (`docs/World-and-Survival.md`) — next
+- [x] Phase 1 system spec (`docs/World-and-Survival.md`) — 2026-12-24
 - [ ] Phase 2 system spec (`docs/Gathering-and-Inventory.md`) — next
 
 ## 11. Open questions for later specs

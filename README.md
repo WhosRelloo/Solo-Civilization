@@ -10,7 +10,7 @@ Hunters awaken. Gates tear open. Monsters spill into the world. Players gather, 
 
 ![Solo Civilization cover](docs/img/cover-banner.jpg)
 
-**Current stage:** Stage 1 — Identity + Design Gate (active). Design Gate v1.0 written, repo structure live. The game has not been built in Roblox Studio yet.
+**Current stage:** Stage 1 — Identity + Design Gate (active). Design Gate v1.0 and the Phase 1 system spec are written. The game has not been built in Roblox Studio yet.
 
 ## Repository map
 
@@ -18,6 +18,7 @@ Hunters awaken. Gates tear open. Monsters spill into the world. Players gather, 
 |---|---|
 | [`CHANGELOG.md`](CHANGELOG.md) | Full changelog, newest first |
 | [`docs/Design-Gate.md`](docs/Design-Gate.md) | **Stage 1 deliverable:** fantasy, pillars with test questions, core loops, scope in/out, locked decisions |
+| [`docs/World-and-Survival.md`](docs/World-and-Survival.md) | **Phase 1 system spec:** spawn, map regions, survival stats, year clock, death and respawn, first-minute flow, test plan T01–T16 |
 | [`docs/Game-Design.md`](docs/Game-Design.md) | Game overview and system map (what we build and why) |
 | [`docs/Roadmap.md`](docs/Roadmap.md) | Stage 1 plan + the 14 development phases and their exit tests |
 | [`docs/Implementation-Status.md`](docs/Implementation-Status.md) | Version-by-version index of what exists, what was tested, what is open |
@@ -35,6 +36,8 @@ Hunters awaken. Gates tear open. Monsters spill into the world. Players gather, 
 5. **One source of truth per thing.** Research and decisions: the vault. Specs and status: `docs/`. Posts: `updates/discord/`.
 
 ## Latest update
+
+**Phase 1 system spec written (2026-12-24):** [`docs/World-and-Survival.md`](docs/World-and-Survival.md) defines spawn at Camp Hollow, six map regions on a 1,600 × 1,600 stud block, health/hunger/thirst numbers, the 16-minute day and 128-minute year clock, weather, campfires, death and respawn, the first-minute quest chain, server authority and data, and tests T01–T16. No Studio changes yet.
 
 **Stage 0 approved; Stage 1 begins (2026-12-24):** recon report accepted. Design Gate v1.0 written: three start paths (Founder, Settler, Independent Hunter), five pillars, three loops, scope in/out, and the core decisions (80-player target, slower year clock, earned ranks, no paid power, shadows as a command layer). Repo restructured to match Nightmare Highschool. The Obsidian vault opened and checked in Obsidian 1.15.1 with its cover banner.
 

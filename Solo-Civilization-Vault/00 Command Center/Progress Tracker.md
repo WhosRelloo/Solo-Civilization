@@ -36,7 +36,7 @@ tags: [tracker]
 - [x] Cover banner generated and embedded
 - [x] Canvas map rebuilt for clean cards and labels
 - [x] Vault approved and updated to Stage 1
-- [ ] Phase 1 system spec: `docs/World-and-Survival.md`
+- [x] Phase 1 system spec: `docs/World-and-Survival.md` — [[05 Design/Phase 1 - World and Survival|vault summary]] (spec ready for owner review)
 - [ ] Phase 2 system spec: `docs/Gathering-and-Inventory.md`
 - [ ] Inspect the open Solo Civilization Studio place; record its state
 - [ ] First grey-box build + playable-state audit in `tools/world-foundation/REPORT.md`
@@ -45,7 +45,7 @@ tags: [tracker]
 
 | # | Phase | Status | Exit condition |
 |---|---|---|---|
-| 1 | World foundation and survival | ⏳ Next (spec first) | Player spawns, survives, and finds the first goal in under 60 s |
+| 1 | World foundation and survival | 🟡 Spec ready — Studio audit + build next | Player spawns, survives, and finds the first goal in under 60 s |
 | 2 | Resource gathering and inventory | 🔒 | Gather → carry → store → craft works and saves |
 | 3 | Settlement claims and construction | 🔒 | Founder claims, places buildings, re-joins and finds them saved |
 | 4 | Settlement storage, production, upkeep | 🔒 | Resources flow, buildings produce, upkeep drains |

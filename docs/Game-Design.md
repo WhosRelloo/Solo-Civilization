@@ -64,6 +64,8 @@ Solo Civilization is a 80-player persistent Roblox survival civilization game in
 
 ## What comes next
 
-1. Phase 1 system spec: `docs/World-and-Survival.md` (spawn, map regions, survival bars, first-minute flow).
-2. Phase 2 system spec: `docs/Gathering-and-Inventory.md`.
-3. Build the first playable grey-box in Roblox Studio and record the test in `docs/Implementation-Status.md`.
+1. Phase 2 system spec: `docs/Gathering-and-Inventory.md`.
+2. Audit the open **Solo Civilization** Studio place and record its state.
+3. Build the first playable grey-box from `docs/World-and-Survival.md` and record the test in `docs/Implementation-Status.md`.
+
+The Phase 1 spec is written: `docs/World-and-Survival.md` (spawn, map regions, survival stats, year clock, death and respawn, first-minute flow, test plan T01–T16).

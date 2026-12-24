@@ -9,6 +9,29 @@ Newest first. One entry per research session. Template: [[99 Templates/Research 
 
 ---
 
+## 2026-12-24 — Phase 1 system spec written
+
+**Goal:** Turn the Design Gate into a buildable spec for Phase 1 (world and survival).
+
+### What we did
+- Wrote `docs/World-and-Survival.md` v0.1.0: spawn, 6 map regions on a 1,600 × 1,600 stud grey box, survival stats and drain rates, 16-min day / 128-min year clock, seasons and weather, campfire, death and respawn, first-minute flow, server authority and data schemas, UI, performance budget, and test plan T01–T16.
+- Added vault summary: [[05 Design/Phase 1 - World and Survival]].
+
+### Key choices (defaults, owner can change)
+- Founder only in Phase 1; Settler arrives in Phase 3; Independent Hunter in Phase 5.
+- Onboarding ends at "Survive your first night" in Phase 1. The Design Gate's Hunter outpost / first fight steps resume in Phases 3 and 5.
+- Hunger 80 → 0 in 24 min at base; thirst 80 → 0 in 18 min 40 s; warnings at ≤ 30; at 0 health drains after 5 s grace.
+- Respawn: 5 s, at latest surviving campfire or Camp Hollow pad; stats 100 / 60 / 60; nothing lost.
+- No offline drain; the world clock stops when no server runs; max 2 persistent campfires per player.
+- Map size 1,600 × 1,600 studs for Phase 1; final size decided after the speed test.
+
+### Next
+- Owner review of the Phase 1 defaults.
+- Phase 2 system spec: `docs/Gathering-and-Inventory.md`.
+- Audit the Solo Civilization Studio place, then build the first grey-box.
+
+---
+
 ## 2026-12-24 — Stage 1 begins: Design Gate, vault QA, repo structure
 
 **Goal:** Check the vault in Obsidian, fix visual issues, add cover art, and start Stage 1 after Stage 0 approval.

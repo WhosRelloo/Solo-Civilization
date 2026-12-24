@@ -9,7 +9,7 @@
 		{"id":"n07foundation","type":"text","text":"## 🏗 RECOMMENDED FOUNDATION\nThree start paths · three loops\nFive testable pillars\n[[03 Design Principles/Recommended Gameplay Foundation|Foundation]]","x":800,"y":500,"width":320,"height":160,"color":"4"},
 		{"id":"n08report","type":"text","text":"## 📜 STAGE 0 REPORT\nFindings · principles · recommendation\n**APPROVED 2026-12-24**\n[[01 Stage 0 Recon/Reconnaissance Report|Read the report]]","x":400,"y":770,"width":320,"height":170,"color":"3"},
 		{"id":"n09gate","type":"text","text":"## ✅ OWNER APPROVAL\nStage 0 approved.\nStage 1 is **ACTIVE**.","x":880,"y":770,"width":260,"height":130,"color":"2"},
-		{"id":"n10stage1","type":"text","text":"## 🟢 STAGE 1 — DESIGN GATE\nv1.0 active · repo structured\n[[05 Design/Design Gate|Design Gate]] · [[05 Design/Roadmap|Roadmap]]\nNext: Phase 1 system spec","x":840,"y":1000,"width":330,"height":170,"color":"4"}
+		{"id":"n10stage1","type":"text","text":"## 🟢 STAGE 1 — DESIGN GATE\nv1.0 active · Phase 1 spec written\n[[05 Design/Design Gate|Design Gate]] · [[05 Design/Roadmap|Roadmap]]\n[[05 Design/Phase 1 - World and Survival|Phase 1 Spec]] · Next: Phase 2 spec","x":840,"y":1000,"width":330,"height":170,"color":"4"}
 	],
 	"edges":[
 		{"id":"e01","fromNode":"n01archive","fromSide":"bottom","toNode":"n02opengame","toSide":"top","label":"seen live"},

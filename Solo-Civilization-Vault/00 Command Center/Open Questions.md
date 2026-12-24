@@ -17,6 +17,15 @@ Facts we could not confirm, and decisions for the owner. Add new items as `- [ ]
 - [x] Monetization: **cosmetics + convenience only**.
 - [x] Repo layout: mirror Nightmare Highschool + this vault.
 
+## Phase 1 spec defaults — owner review (defaults active for the build)
+- [ ] Respawn penalty: Hunger and Thirst 60 on respawn (from 80); nothing lost.
+- [ ] No offline drain; world clock stops when no server runs.
+- [ ] Max 2 persistent campfires per player; fuel burns only while the server runs.
+- [ ] Deep water pushes back; no drowning in Phase 1.
+- [ ] Fall damage capped at 90, so a fall cannot kill from full health.
+- [ ] Map size: 1,600 × 1,600 studs grey box for Phase 1; final size after the speed test.
+- [ ] Onboarding ends at "Survive your first night" in Phase 1 (gate steps 4–5 move to Phases 3 and 5).
+
 ## About the game that was open (Generic Mythology) — still unknown
 - [ ] How are civilizations/teams ("Alexandria", "6KNIA", "Fallen One", "Drakon", "Pelion", "Jollyland") created, joined, renamed, and led?
 - [ ] What exactly does ancestry (Aegean, Levantine, Northern, Nilotic, Anatolian) change?
@@ -34,7 +43,7 @@ Facts we could not confirm, and decisions for the owner. Add new items as `- [ ]
 - [ ] What makes players stay past week one? (Weak evidence only: inheritance, weekly events, clan rolls.)
 
 ## Stage 1 — to answer in system specs
-- [ ] Phase 1: exact survival drain rates, start stats, respawn rules, map size and regions.
+- [x] Phase 1: survival drain rates, start stats, respawn rules, map size and regions — answered in [[05 Design/Phase 1 - World and Survival]] (defaults await owner review).
 - [ ] Phase 2: tool tiers, node respawn, first recipes, inventory size and hotbar layout.
 - [ ] Phase 3–4: building list, costs, footprints, upkeep, production rates.
 - [ ] Phase 5: stats, skills, XP curve, combat frame data, weapon identities.

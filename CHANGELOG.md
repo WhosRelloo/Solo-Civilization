@@ -2,6 +2,20 @@
 
 Newest first. This file tracks the **project** (docs, repo, and later the game). Vault-only changes are also listed in `Solo-Civilization-Vault/00 Command Center/Changelog.md`.
 
+## 0.2.0 — 2026-12-24 — Phase 1 system spec
+
+### Added
+- **`docs/World-and-Survival.md`** — Phase 1 spec: spawn, map regions (6 regions on a 1,600 × 1,600 stud grey box), survival stats and drain rates, year clock/seasons/weather, campfire, death and respawn, first-minute onboarding chain, server authority/remotes/data, UI, performance budget, and test plan T01–T16 with exit criteria.
+- Vault summary note `05 Design/Phase 1 - World and Survival.md`; dashboard, tracker, research log, open questions, START HERE and canvas updated.
+
+### Changed
+- Roadmap, Design Gate checklist, Game Design "what comes next", README, and Implementation Status now show the Phase 1 spec done. Phase 2 spec is next.
+- Declared Phase 1 deviations from the Design Gate: Founder-only path, onboarding ends at "Survive your first night", campfire instead of full Camp, temporary Wood counter before inventory.
+
+### Notes
+- No Roblox Studio changes yet. The open "Solo Civilization" Studio place still needs an audit before the first build.
+- Spec numbers (drain rates, respawn penalty, map size) are defaults for owner review and Phase 1 playtest.
+
 ## 0.1.0 — 2026-12-24 — Stage 0 approved, Stage 1 begins
 
 ### Added

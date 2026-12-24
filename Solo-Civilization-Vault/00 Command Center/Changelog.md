@@ -7,6 +7,12 @@ tags: [changelog]
 # 🗂 CHANGELOG (vault)
 Newest first. This tracks the **vault**, not the game. Game changes live in the repo `CHANGELOG.md`.
 
+## 2026-12-24 — v0.2.1 — Render fixes
+
+- Hid inline properties in documents (`app.json`) so the cover banner, title and callouts sit at the top. Properties stay in the data and sidebar.
+- Quoted `{{date}}` / `{{title}}` placeholders in all 5 templates so Obsidian shows them as text, not a broken date property.
+- Verified in Obsidian 1.16.2: cover banner, quote/success callouts, tables, template cards, and the rebuilt canvas render correctly.
+
 ## 2026-12-24 — v0.2.0 — Stage 1 opened
 
 - ✅ **Stage 0 approved by owner.** Report status set to approved.

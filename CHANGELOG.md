@@ -21,6 +21,7 @@ Newest first. This file tracks the **project** (docs, repo, and later the game).
 ### Fixed
 - Broken link in the Comparison Matrix to the open-game note.
 - Canvas card sizes/labels and old "LOCKED" references after the Stage 1 rename.
+- Template date placeholders rendered as a YAML error; now quoted. Inline properties hidden so the vault cover reads cleanly.
 
 ### Notes
 - **No Roblox Studio changes have been made yet.** The open "Solo Civilization" Studio place was seen but not inspected.

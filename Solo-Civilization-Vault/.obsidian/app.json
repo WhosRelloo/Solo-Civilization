@@ -1,0 +1,14 @@
+{
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "showInlineTitle": false,
+  "readableLineLength": true,
+  "defaultViewMode": "preview",
+  "attachmentFolderPath": "Assets",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00 Command Center",
+  "promptDelete": true,
+  "showUnsupportedFiles": true,
+  "propertiesInDocument": "visible"
+}

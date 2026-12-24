@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"n01archive","type":"text","text":"## ⚔ THE MONARCH'S ARCHIVE\nStage 0 research → Stage 1 design\n[[START HERE|Open the hub]]","x":400,"y":0,"width":320,"height":130,"color":"5"},
+		{"id":"n02opengame","type":"text","text":"## 🔴 OPEN GAME\nGeneric Mythology Civilization Game\n**Seen live** on 2026-12-24\n[[01 Stage 0 Recon/Open Game - Generic Mythology Civilization Game|Field notes]]","x":0,"y":230,"width":320,"height":170,"color":"1"},
+		{"id":"n03matrix","type":"text","text":"## 📊 COMPARABLE GAMES\n10 games studied side by side\nCCU, loops, strengths, weaknesses\n[[02 Comparable Games/Comparison Matrix|Comparison Matrix]]","x":400,"y":230,"width":320,"height":170,"color":"6"},
+		{"id":"n04principles","type":"text","text":"## 🧠 DESIGN PRINCIPLES\n14 rules the genre proves\nEach with a test question\n[[03 Design Principles/What Makes Civilization Games Work|What works]]","x":800,"y":230,"width":320,"height":170,"color":"4"},
+		{"id":"n05codex","type":"text","text":"## 🌌 SOLO LEVELING CODEX\nHunters · The System · Gates\nMonsters · Shadows · Monarchs\n[[04 Solo Leveling Codex/World and Identity|World and Identity]]","x":1200,"y":230,"width":320,"height":170,"color":"6"},
+		{"id":"n06original","type":"text","text":"## 💡 ORIGINAL SYSTEMS\n12 systems only our game has\nShadows · Gates · Contracts\n[[03 Design Principles/Original Systems for Solo Civilization|Original systems]]","x":400,"y":500,"width":320,"height":160,"color":"4"},
+		{"id":"n07foundation","type":"text","text":"## 🏗 RECOMMENDED FOUNDATION\nThree start paths · three loops\nFive testable pillars\n[[03 Design Principles/Recommended Gameplay Foundation|Foundation]]","x":800,"y":500,"width":320,"height":160,"color":"4"},
+		{"id":"n08report","type":"text","text":"## 📜 STAGE 0 REPORT\nFindings · principles · recommendation\n**APPROVED 2026-12-24**\n[[01 Stage 0 Recon/Reconnaissance Report|Read the report]]","x":400,"y":770,"width":320,"height":170,"color":"3"},
+		{"id":"n09gate","type":"text","text":"## ✅ OWNER APPROVAL\nStage 0 approved.\nStage 1 is **ACTIVE**.","x":880,"y":770,"width":260,"height":130,"color":"2"},
+		{"id":"n10stage1","type":"text","text":"## 🟢 STAGE 1 — DESIGN GATE\nv1.0 active · repo structured\n[[05 Design/Design Gate|Design Gate]] · [[05 Design/Roadmap|Roadmap]]\nNext: Phase 1 system spec","x":840,"y":1000,"width":330,"height":170,"color":"4"}
+	],
+	"edges":[
+		{"id":"e01","fromNode":"n01archive","fromSide":"bottom","toNode":"n02opengame","toSide":"top","label":"seen live"},
+		{"id":"e02","fromNode":"n01archive","fromSide":"bottom","toNode":"n03matrix","toSide":"top","label":"studied"},
+		{"id":"e03","fromNode":"n02opengame","fromSide":"bottom","toNode":"n08report","toSide":"left","label":"findings"},
+		{"id":"e04","fromNode":"n03matrix","fromSide":"right","toNode":"n04principles","toSide":"left","label":"extract"},
+		{"id":"e05","fromNode":"n04principles","fromSide":"right","toNode":"n05codex","toSide":"left","label":"fuse with canon"},
+		{"id":"e06","fromNode":"n03matrix","fromSide":"bottom","toNode":"n06original","toSide":"top","label":"modernize"},
+		{"id":"e07","fromNode":"n04principles","fromSide":"bottom","toNode":"n07foundation","toSide":"top","label":"apply"},
+		{"id":"e08","fromNode":"n06original","fromSide":"bottom","toNode":"n08report","toSide":"top","label":"proposals"},
+		{"id":"e09","fromNode":"n07foundation","fromSide":"bottom","toNode":"n08report","toSide":"right","label":"design gate input"},
+		{"id":"e10","fromNode":"n08report","fromSide":"right","toNode":"n09gate","toSide":"left"},
+		{"id":"e11","fromNode":"n09gate","fromSide":"bottom","toNode":"n10stage1","toSide":"top","label":"unlocked"}
+	]
+}

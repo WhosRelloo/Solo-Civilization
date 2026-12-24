@@ -1,0 +1,22 @@
+# Freebuff / agent workspace
+.freebuff/
+
+# Obsidian per-window state and cache (keep theme, snippets, graph, templates)
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache
+**/.obsidian/plugins/obsidian-local-rest-api/data.json
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Node (only if a tool adds it)
+node_modules/
+
+# Roblox / Studio local backups that should be archived deliberately
+*.rbxl.lock
+*.rbxlx.lock

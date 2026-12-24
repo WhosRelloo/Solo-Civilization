@@ -1,0 +1,29 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    { "query": "path:\"00 Command Center\"", "color": { "a": 1, "rgb": 6583435 } },
+    { "query": "path:\"01 Stage 0 Recon\"", "color": { "a": 1, "rgb": 3899638 } },
+    { "query": "path:\"02 Comparable Games\"", "color": { "a": 1, "rgb": 9138166 } },
+    { "query": "path:\"03 Design Principles\"", "color": { "a": 1, "rgb": 2282478 } },
+    { "query": "path:\"04 Solo Leveling Codex\"", "color": { "a": 1, "rgb": 10980346 } },
+    { "query": "path:\"05 Design Locked\"", "color": { "a": 1, "rgb": 16096779 } }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.5,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 240,
+  "scale": 0.9,
+  "close": true
+}

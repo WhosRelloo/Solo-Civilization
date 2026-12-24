@@ -1,0 +1,161 @@
+/* ============================================================
+   SOLO CIVILIZATION — THE MONARCH'S ARCHIVE
+   Obsidian CSS snippet. Palette: dark navy, black, silver,
+   electric blue, shadow purple. Keep contrast readable.
+   ============================================================ */
+
+.theme-dark {
+  --background-primary: #060b18;
+  --background-primary-alt: #0a1224;
+  --background-secondary: #081020;
+  --background-secondary-alt: #0c1730;
+  --background-modifier-border: #1d2c4f;
+  --background-modifier-hover: rgba(61, 139, 255, 0.12);
+  --text-normal: #d9e2f5;
+  --text-muted: #8b9bc0;
+  --text-faint: #5d6d92;
+  --text-accent: #4c95ff;
+  --text-accent-hover: #8bb9ff;
+  --interactive-accent: #3b82f6;
+  --interactive-accent-hover: #6aa7ff;
+  --link-color: #6aa7ff;
+  --link-color-hover: #a8c8ff;
+  --link-external-color: #b9a3ff;
+  --code-background: #0a1224;
+  --code-normal: #a8c8ff;
+  --h1-color: #eef4ff;
+  --h2-color: #7fb2ff;
+  --h3-color: #b9a3ff;
+  --h4-color: #8fa4cc;
+  --h5-color: #8fa4cc;
+  --hr-color: #22345c;
+  --tag-background: rgba(59, 130, 246, 0.16);
+  --tag-color: #9cc2ff;
+  --tag-background-hover: rgba(139, 92, 246, 0.25);
+  --tag-color-hover: #d6c8ff;
+  --checkbox-color: #3b82f6;
+  --blockquote-border-color: #3b82f6;
+  --table-header-background: #0c1730;
+  --table-border-color: #1d2c4f;
+  --scrollbar-thumb-bg: #1d2c4f;
+  --scrollbar-active-thumb-bg: #3b82f6;
+}
+
+/* Ambient background */
+.theme-dark .workspace-leaf-content[data-type="markdown"] .view-content {
+  background:
+    radial-gradient(1100px 520px at 88% -10%, rgba(59, 130, 246, 0.10), transparent 60%),
+    radial-gradient(900px 520px at 0% 110%, rgba(139, 92, 246, 0.09), transparent 60%),
+    var(--background-primary);
+}
+
+/* Ribbon + titlebar */
+.theme-dark .workspace-ribbon.mod-left {
+  background: #050914;
+  border-right: 1px solid #16233f;
+}
+.theme-dark .titlebar {
+  background: linear-gradient(90deg, #050914, #0a1730 55%, #140f2e);
+  border-bottom: 1px solid #1d2c4f;
+}
+
+/* Headings */
+.theme-dark h1 {
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 22px rgba(59, 130, 246, 0.35);
+  border-bottom: 1px solid #1d2c4f;
+  padding-bottom: 0.25em;
+}
+.theme-dark h2 {
+  letter-spacing: 0.03em;
+  border-left: 3px solid #3b82f6;
+  padding-left: 0.55em;
+}
+.theme-dark h3 { letter-spacing: 0.02em; }
+
+/* Links */
+.theme-dark .markdown-preview-view a.internal-link,
+.theme-dark .markdown-rendered a.internal-link {
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(106, 167, 255, 0.45);
+}
+.theme-dark .markdown-preview-view a.internal-link:hover {
+  text-shadow: 0 0 12px rgba(106, 167, 255, 0.6);
+}
+
+/* Tables */
+.theme-dark table {
+  border-collapse: collapse;
+  border: 1px solid #1d2c4f;
+}
+.theme-dark th {
+  background: linear-gradient(180deg, #0e1c3a, #0a142a);
+  color: #bcd3ff;
+  letter-spacing: 0.02em;
+}
+.theme-dark tr:nth-child(even) td { background: rgba(12, 23, 48, 0.45); }
+
+/* Callouts */
+.theme-dark .callout {
+  border: 1px solid #1d2c4f;
+  border-left-width: 4px;
+  border-radius: 8px;
+  background: rgba(10, 18, 36, 0.82);
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.35);
+}
+.theme-dark .callout-title { letter-spacing: 0.02em; }
+.theme-dark .callout[data-callout="note"] { border-left-color: #3b82f6; }
+.theme-dark .callout[data-callout="abstract"] { border-left-color: #8b5cf6; }
+.theme-dark .callout[data-callout="info"] { border-left-color: #22d3ee; }
+.theme-dark .callout[data-callout="success"] { border-left-color: #34d399; }
+.theme-dark .callout[data-callout="warning"] { border-left-color: #f59e0b; }
+.theme-dark .callout[data-callout="danger"] { border-left-color: #ef4444; }
+.theme-dark .callout[data-callout="quote"] { border-left-color: #a78bfa; }
+.theme-dark .callout[data-callout="tip"] { border-left-color: #38bdf8; }
+.theme-dark .callout[data-callout="example"] { border-left-color: #8b5cf6; }
+
+/* Tasks */
+.theme-dark .task-list-item.is-checked { color: #8b9bc0; }
+
+/* Tags */
+.theme-dark a.tag {
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  border-radius: 999px;
+  padding: 0 0.6em;
+  font-weight: 600;
+  font-size: 0.82em;
+}
+
+/* Code */
+.theme-dark code {
+  border: 1px solid #16233f;
+  border-radius: 4px;
+}
+
+/* Blockquotes */
+.theme-dark blockquote {
+  border-left: 3px solid #8b5cf6;
+  background: rgba(139, 92, 246, 0.07);
+  padding: 0.4em 0.9em;
+  border-radius: 0 8px 8px 0;
+}
+
+/* File explorer polish */
+.theme-dark .nav-folder-title { letter-spacing: 0.01em; }
+.theme-dark .nav-file-title.is-active {
+  background: rgba(59, 130, 246, 0.18);
+  border-left: 2px solid #3b82f6;
+}
+
+/* Graph */
+.theme-dark .graph-view.color-fill-tag { color: #a78bfa; }
+
+/* Vault name pill */
+.theme-dark .workspace-drawer-vault-name,
+.theme-dark .vault-name {
+  color: #9cc2ff;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.78em;
+}

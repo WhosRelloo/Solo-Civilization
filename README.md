@@ -1,1 +1,41 @@
-# Solo-Civilization
+# Solo Civilization
+
+**A Roblox civilization survival game set in a Solo Leveling-inspired world.**
+
+Hunters awaken. Gates tear open. Monsters spill into the world. Players gather, build settlements, form guilds, earn hunter ranks, command shadows, and fight for territory and survival.
+
+- **Civilization gameplay is the foundation.**
+- **Solo Leveling is the identity, theme, and gameplay inspiration.**
+- **Nothing is sold that gives combat power.**
+
+![Solo Civilization cover](docs/img/cover-banner.jpg)
+
+**Current stage:** Stage 1 — Design (Design Gate v1.0 approved for drafting, repo structure live). The game has not been built in Roblox Studio yet.
+
+## Repository map
+
+| Path | What |
+|---|---|
+| [`CHANGELOG.md`](CHANGELOG.md) | Full changelog, newest first |
+| [`docs/Design-Gate.md`](docs/Design-Gate.md) | **Stage 1 deliverable:** fantasy, pillars with test questions, core loops, scope in/out, locked decisions |
+| [`docs/Game-Design.md`](docs/Game-Design.md) | Game overview and system map (what we build and why) |
+| [`docs/Roadmap.md`](docs/Roadmap.md) | Stage 1 plan + the 14 development phases and their exit tests |
+| [`docs/Implementation-Status.md`](docs/Implementation-Status.md) | Version-by-version index of what exists, what was tested, what is open |
+| [`Solo-Civilization-Vault/`](Solo-Civilization-Vault/) | **The Monarch's Archive:** Obsidian vault with Stage 0 research, comparable game studies, Solo Leveling codex, design principles, templates, canvas map |
+| [`updates/discord/`](updates/discord/) | Ready-to-paste Discord posts (each under 2000 characters) |
+| [`tools/`](tools/) | Per-feature Roblox Studio mirrors and checks: `live/`, `pre/`, `checks/`, `REPORT.md` |
+| [`art/`](art/) | Original art: branding, UI kit, characters, VFX sources |
+
+## How the project works
+
+1. **Research first.** Every big claim lives in the vault and has a source or a test note.
+2. **Stage gates.** Stage 0 (reconnaissance) is approved. Stage 1 (identity + design gate) is active. Each development phase has an exit test in [`docs/Roadmap.md`](docs/Roadmap.md).
+3. **Playable over paper.** A feature is done only when it was tested in Roblox Studio: solo, multiplayer, mobile controls, save/reload, permissions, exploit cases, performance.
+4. **Server owns state.** Combat, inventory, resources, construction, trading, ownership, permissions, territory, rewards, and progression are validated on the server.
+5. **One source of truth per thing.** Research and decisions: the vault. Specs and status: `docs/`. Posts: `updates/discord/`.
+
+## Latest update
+
+**Stage 0 approved; Stage 1 begins (2026-12-24):** recon report accepted. Design Gate v1.0 written: three start paths (Founder, Settler, Independent Hunter), five pillars, three loops, scope in/out, and the core decisions (80-player target, slower year clock, earned ranks, no paid power, shadows as a command layer). Repo restructured to match Nightmare Highschool. The Obsidian vault opened and checked in Obsidian 1.15.1 with its cover banner.
+
+See [the announcement](updates/discord/announcements/2026-12-24-stage-0-approved.md), [`docs/Implementation-Status.md`](docs/Implementation-Status.md) and [`CHANGELOG.md`](CHANGELOG.md).

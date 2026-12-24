@@ -1,0 +1,11 @@
+{
+  "theme": "obsidian",
+  "accentColor": "#3b82f6",
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "solo-civilization"
+  ],
+  "showViewHeader": true,
+  "nativeMenus": false,
+  "showRibbon": true
+}

@@ -9,6 +9,27 @@ Newest first. One entry per research session. Template: [[99 Templates/Research 
 
 ---
 
+## 2026-12-24 — Phase 2 system spec + Solo Civilization Studio audit
+
+**Goal:** Write the Phase 2 spec (gathering, inventory, tools, crafting) and record the real state of the Studio place before any build.
+
+### What we did
+- Wrote `docs/Gathering-and-Inventory.md` v0.1.0: 259 nodes, hand + Crude/Iron tools and Sickle, 24-slot bag + 6-slot hotbar, Camp Chest, Workbench, Furnace, Campfire cooking, drops, server ledger, schema v2 with v1 migration, UI, performance budget, and tests G01–G18.
+- Added vault summary: [[05 Design/Phase 2 - Gathering and Inventory]].
+- Audited the open Studio place read-only with the Roblox Studio MCP; full report in `tools/world-foundation/STUDIO-AUDIT.md`.
+
+### Studio audit results (short)
+- **Solo Civilization**, place `123540052565365`, universe `10794119545`, group creator `62192175`, PlaceVersion 3, cloud saved, Edit mode.
+- Workspace: 2048 × 16 × 2048 Baseplate (top at y = 0), one default SpawnLocation at the origin, empty Terrain (0 non-air voxels), editor Camera. `StreamingEnabled = true`, gravity 196.2. No models, folders, regions, landmarks, or attributes.
+- Services: ServerScriptService, ReplicatedStorage, ReplicatedFirst, StarterGui, StarterPack, Teams empty; StarterPlayer has no scripts (WalkSpeed 16, JumpPower 50); ServerStorage holds only the `Eclipse Animator Saves` folder from the Eclipse Animator plugin; Lighting has Sky, SunRays, Atmosphere, Bloom, DepthOfField with ClockTime 14.5, brightness 3.
+- **0 scripts, 0 remotes, 0 game tools/GUIs, 0 saved data.** No naming conflicts; nothing to clean up before the Phase 1 build.
+- Not checked: production server size (Studio shows default 60), game page settings, DataStore API access, plugin list, playtest performance.
+
+### Next
+- Owner review of the Phase 1 and Phase 2 defaults, then the Phase 1 grey-box build.
+
+---
+
 ## 2026-12-24 — Phase 1 system spec written
 
 **Goal:** Turn the Design Gate into a buildable spec for Phase 1 (world and survival).

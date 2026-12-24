@@ -10,7 +10,7 @@ Hunters awaken. Gates tear open. Monsters spill into the world. Players gather, 
 
 ![Solo Civilization cover](docs/img/cover-banner.jpg)
 
-**Current stage:** Stage 1 — Identity + Design Gate (active). Design Gate v1.0 and the Phase 1 system spec are written. The game has not been built in Roblox Studio yet.
+**Current stage:** Stage 1 — Identity + Design Gate (deliverables complete). Design Gate v1.0, the Phase 1 and Phase 2 specs, and the Studio audit are done. The game has not been built in Roblox Studio yet.
 
 ## Repository map
 
@@ -19,6 +19,7 @@ Hunters awaken. Gates tear open. Monsters spill into the world. Players gather, 
 | [`CHANGELOG.md`](CHANGELOG.md) | Full changelog, newest first |
 | [`docs/Design-Gate.md`](docs/Design-Gate.md) | **Stage 1 deliverable:** fantasy, pillars with test questions, core loops, scope in/out, locked decisions |
 | [`docs/World-and-Survival.md`](docs/World-and-Survival.md) | **Phase 1 system spec:** spawn, map regions, survival stats, year clock, death and respawn, first-minute flow, test plan T01–T16 |
+| [`docs/Gathering-and-Inventory.md`](docs/Gathering-and-Inventory.md) | **Phase 2 system spec:** nodes, tools, inventory, crafting, stations, migration, test plan G01–G18 |
 | [`docs/Game-Design.md`](docs/Game-Design.md) | Game overview and system map (what we build and why) |
 | [`docs/Roadmap.md`](docs/Roadmap.md) | Stage 1 plan + the 14 development phases and their exit tests |
 | [`docs/Implementation-Status.md`](docs/Implementation-Status.md) | Version-by-version index of what exists, what was tested, what is open |
@@ -36,6 +37,8 @@ Hunters awaken. Gates tear open. Monsters spill into the world. Players gather, 
 5. **One source of truth per thing.** Research and decisions: the vault. Specs and status: `docs/`. Posts: `updates/discord/`.
 
 ## Latest update
+
+**Phase 2 spec + Studio audit (2026-12-24):** [`docs/Gathering-and-Inventory.md`](docs/Gathering-and-Inventory.md) covers 259 nodes with hand and tool gathering, a 24-slot bag + 6-slot hotbar, Camp Chest, Workbench, Furnace, Campfire cooking, a server item ledger, v1→v2 migration, and tests G01–G18. The open **Solo Civilization** Studio place (place `123540052565365`, version 3) was audited read-only: empty 2048 × 2048 baseplate, one SpawnLocation, empty Terrain, 0 scripts, streaming on. State: [`tools/world-foundation/STUDIO-AUDIT.md`](tools/world-foundation/STUDIO-AUDIT.md).
 
 **Phase 1 system spec written (2026-12-24):** [`docs/World-and-Survival.md`](docs/World-and-Survival.md) defines spawn at Camp Hollow, six map regions on a 1,600 × 1,600 stud block, health/hunger/thirst numbers, the 16-minute day and 128-minute year clock, weather, campfires, death and respawn, the first-minute quest chain, server authority and data, and tests T01–T16. No Studio changes yet.
 

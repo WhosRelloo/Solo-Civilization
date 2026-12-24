@@ -16,11 +16,11 @@ Repo copy: `docs/Roadmap.md`. Phase test evidence: `docs/Implementation-Status.m
 - [x] Repo structure like Nightmare Highschool (`README.md`, `CHANGELOG.md`, `CLAUDE.md`, `docs/`, `tools/`, `art/`, `updates/discord/`)
 - [x] Vault updated, banner added, canvas cleaned, Obsidian render check
 - [x] Phase 1 system spec — `docs/World-and-Survival.md` · [[05 Design/Phase 1 - World and Survival|vault summary]]
-- [ ] **Next:** Phase 2 system spec — `docs/Gathering-and-Inventory.md`
-- [ ] Inspect the open Solo Civilization Studio place and record its state
-- [ ] First grey-box build + test note (`tools/world-foundation/REPORT.md`)
+- [x] Phase 2 system spec — `docs/Gathering-and-Inventory.md` · [[05 Design/Phase 2 - Gathering and Inventory|vault summary]]
+- [x] Studio place audited read-only — `tools/world-foundation/STUDIO-AUDIT.md` (place 123540052565365, empty baseplate, 0 scripts)
+- [ ] **Next:** first grey-box build + test note (`tools/world-foundation/REPORT.md`)
 
-**Stage 1 exit:** Design Gate active + Phase 1–2 specs ready to build. The Phase 1 spec is written; the Phase 2 spec is next. No gameplay code before its spec exists.
+**Stage 1 exit:** Design Gate active + Phase 1–2 specs ready to build + Studio place audited. All are done. Next: owner review, then the Phase 1 build.
 
 ## Development phases
 Every phase needs a spec, implementation, and a **playable-state audit**: solo, multiplayer, edge cases, mobile controls, save/load, permissions, exploit resistance, performance.

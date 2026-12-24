@@ -2,6 +2,21 @@
 
 Newest first. This file tracks the **project** (docs, repo, and later the game). Vault-only changes are also listed in `Solo-Civilization-Vault/00 Command Center/Changelog.md`.
 
+## 0.3.0 — 2026-12-24 — Phase 2 system spec + Studio audit
+
+### Added
+- **`docs/Gathering-and-Inventory.md`** — Phase 2 spec: 259 nodes (hand, Crude and Iron tools, Sickle), 24-slot bag + 6-slot hotbar, Camp Chest, Workbench, Furnace smelting, Campfire cooking, dropped items, server item ledger, save schema v2 + v1 migration, UI, performance budget, tests G01–G18.
+- Vault summary note `05 Design/Phase 2 - Gathering and Inventory.md`.
+- **`tools/world-foundation/STUDIO-AUDIT.md`** — read-only audit of the open Solo Civilization Studio place.
+
+### Changed
+- Design Gate checklist, Roadmap, Game Design, README, Implementation Status, and vault dashboard/tracker now show both specs done and the Studio audit complete. Next: Phase 1 grey-box build after owner go-ahead.
+- Studio audit: place `123540052565365` (universe `10794119545`), group creator `62192175`, version 3, cloud-saved, Edit mode; empty 2048 × 2048 baseplate + one default SpawnLocation + empty Terrain; 0 scripts, remotes, or game GUIs; StreamingEnabled on; WalkSpeed 16 / JumpPower 50; Lighting has Sky, SunRays, Atmosphere, Bloom, DepthOfField.
+
+### Notes
+- No changes were made to the Studio place. No playtest was run. DataStore access and production server size were not checked.
+- Phase 2 spec defaults (stack limits, recipe costs, death keeps inventory, station caps) await owner review.
+
 ## 0.2.0 — 2026-12-24 — Phase 1 system spec
 
 ### Added

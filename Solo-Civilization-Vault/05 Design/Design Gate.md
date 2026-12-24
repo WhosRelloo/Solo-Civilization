@@ -101,7 +101,8 @@ Nomads who leave keep their skills and can join another settlement or work as an
 - [x] Repo structure like Nightmare Highschool
 - [x] Vault checked in Obsidian, banner, canvas rebuilt
 - [x] Phase 1 system spec (`docs/World-and-Survival.md`) — [[05 Design/Phase 1 - World and Survival|vault summary]]
-- [ ] Phase 2 system spec (`docs/Gathering-and-Inventory.md`)
+- [x] Phase 2 system spec (`docs/Gathering-and-Inventory.md`) — [[05 Design/Phase 2 - Gathering and Inventory|vault summary]]
+- [x] Studio place audited before the first build (`tools/world-foundation/STUDIO-AUDIT.md`)
 
 ## 11. Open questions for later specs
 Exact stats and XP curve (Phase 5); building list and costs (3–4); gate timers and break cadence (6); shadow caps (11); guild hierarchy and tax model (7); war windows and peace rules (10); event schedule and Monarch thresholds (12–13). Tracked in [[00 Command Center/Open Questions]].

@@ -8,7 +8,7 @@ tags: [dashboard]
 
 # 🛰 DASHBOARD
 > [!success] Current mission — Stage 1: Identity + Design Gate
-> Stage 0 is **APPROVED** (2026-12-24). The Design Gate v1.0 and the **Phase 1 system spec** are written. Next: owner review of the Phase 1 defaults, the Phase 2 spec, and the first grey-box build.
+> Stage 0 is **APPROVED** (2026-12-24). Stage 1 deliverables are complete: Design Gate v1.0, **Phase 1 and Phase 2 system specs**, and the **Studio place audit**. Next: owner review of the spec defaults, then the first grey-box build (Phase 1).
 
 ## Stage gates
 
@@ -24,8 +24,9 @@ tags: [dashboard]
 | 1. Repo structure (Nightmare Highschool style) | ✅ Done | Root README, CHANGELOG, CLAUDE, docs/, tools/, art/, updates/discord/ |
 | 1. Vault check in Obsidian (theme, callouts, canvas, templates, banner) | ✅ Done | Obsidian 1.15.1 session 2026-12-24 |
 | 1. Phase 1 spec — World and Survival | ✅ Done 2026-12-24 | [[05 Design/Phase 1 - World and Survival]] · docs/World-and-Survival.md |
-| 1. Phase 2 spec — Gathering and Inventory | ⏳ Next | docs/Gathering-and-Inventory.md |
-| 2–9. Build phases | 🔒 Locked until their specs exist | [[05 Design/Roadmap]] |
+| 1. Phase 2 spec — Gathering and Inventory | ✅ Done 2026-12-24 | [[05 Design/Phase 2 - Gathering and Inventory]] · docs/Gathering-and-Inventory.md |
+| 1. Studio place audit (read-only) | ✅ Done 2026-12-24 | `tools/world-foundation/STUDIO-AUDIT.md` · place 123540052565365: empty baseplate, 0 scripts |
+| 1–9. Build phases | 🔒 Locked until the owner gives the build go-ahead | [[05 Design/Roadmap]] |
 
 ## Evidence scoreboard
 
@@ -36,8 +37,9 @@ Deep studies (full notes) .................. 9
 Design principles extracted ................ 14
 Original systems proposed .................. 12
 Design decisions drafted in Design Gate v1.0  12  (ready for owner review)
-System specs written ....................... 1  (Phase 1: World and Survival)
-Phase 1 tests passed ....................... 0  (not built yet)
+System specs written ....................... 2  (Phase 1: World and Survival · Phase 2: Gathering and Inventory)
+Studio place audited ....................... 1  (place 123540052565365: empty baseplate, 0 scripts)
+Phase 1–2 tests passed ..................... 0  (not built yet)
 Game code written .......................... 0  (no Studio changes yet)
 ```
 
@@ -56,13 +58,15 @@ See [[05 Design/Design Gate]] §7 for the full table.
 
 - 🟢 **Design Gate v1.0:** [[05 Design/Design Gate]]
 - 🧱 **Phase 1 spec summary:** [[05 Design/Phase 1 - World and Survival]]
+- 🧰 **Phase 2 spec summary:** [[05 Design/Phase 2 - Gathering and Inventory]]
+- 🔍 **Studio audit:** `tools/world-foundation/STUDIO-AUDIT.md`
 - 🟡 **Roadmap + phase exit tests:** [[05 Design/Roadmap]]
 - 🔵 **Approved Stage 0 report:** [[01 Stage 0 Recon/Reconnaissance Report]]
 - 🗺 **Canvas map:** [[00 Command Center/Research Map.canvas|Research Map]]
 - ❓ **Unknowns:** [[00 Command Center/Open Questions]]
 
 ## Next actions
-1. Owner review of the Phase 1 defaults (see [[05 Design/Phase 1 - World and Survival]] §4).
-2. Write the Phase 2 system spec (gathering, inventory, tools, crafting stations).
-3. Inspect the open **Solo Civilization** Roblox Studio place before any build.
-4. Grey-box the first minute from the Phase 1 spec and record evidence in `tools/world-foundation/REPORT.md`.
+1. Owner review of the Phase 1 and Phase 2 defaults (vault summary notes §4).
+2. Start the Phase 1 grey-box build from the audited Studio place; keep `tools/world-foundation/live/` in sync; record T01–T16 evidence.
+3. Then build Phase 2 from its spec and run G01–G18.
+4. Write the Phase 3 spec (settlement claims and construction) after Phase 1–2 are proven.

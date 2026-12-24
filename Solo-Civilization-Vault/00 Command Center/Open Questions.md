@@ -26,6 +26,16 @@ Facts we could not confirm, and decisions for the owner. Add new items as `- [ ]
 - [ ] Map size: 1,600 × 1,600 studs grey box for Phase 1; final size after the speed test.
 - [ ] Onboarding ends at "Survive your first night" in Phase 1 (gate steps 4–5 move to Phases 3 and 5).
 
+## Phase 2 spec defaults — owner review (defaults active for the build)
+- [ ] Death keeps the whole inventory (no drop on death).
+- [ ] Bag 24 + hotbar 6; stack limits per spec; no weight system.
+- [ ] Crude and Iron tool tiers; tools break at 0 with no repair.
+- [ ] Starter kit = Campfire Kit + Camp Chest Kit (no starter tool).
+- [ ] Public Camp Workbench at Camp Hollow; caps: 1 chest / 1 workbench / 1 furnace / 2 campfires.
+- [ ] Furnace: 1 Iron Ore + 1 Wood → 1 Iron Bar, 6 s, queue 5, buffer 10.
+- [ ] Recipe costs are first-pass balance for the Phase 2 playtest.
+- [ ] Mana Crystal has no Phase 2 recipe (saved for Phase 5+).
+
 ## About the game that was open (Generic Mythology) — still unknown
 - [ ] How are civilizations/teams ("Alexandria", "6KNIA", "Fallen One", "Drakon", "Pelion", "Jollyland") created, joined, renamed, and led?
 - [ ] What exactly does ancestry (Aegean, Levantine, Northern, Nilotic, Anatolian) change?
@@ -44,7 +54,7 @@ Facts we could not confirm, and decisions for the owner. Add new items as `- [ ]
 
 ## Stage 1 — to answer in system specs
 - [x] Phase 1: survival drain rates, start stats, respawn rules, map size and regions — answered in [[05 Design/Phase 1 - World and Survival]] (defaults await owner review).
-- [ ] Phase 2: tool tiers, node respawn, first recipes, inventory size and hotbar layout.
+- [x] Phase 2: tool tiers, node respawn, first recipes, inventory size, hotbar layout — answered in [[05 Design/Phase 2 - Gathering and Inventory]] (defaults await owner review).
 - [ ] Phase 3–4: building list, costs, footprints, upkeep, production rates.
 - [ ] Phase 5: stats, skills, XP curve, combat frame data, weapon identities.
 - [ ] Phase 6: gate ranks, timers, dungeon length, boss mechanics, break cadence.
@@ -52,7 +62,8 @@ Facts we could not confirm, and decisions for the owner. Add new items as `- [ ]
 - [ ] Phase 10: war windows, capture times, supply numbers, peace rules.
 - [ ] Phase 11: shadow extraction odds, field caps, AI budget, per-grade stats.
 - [ ] Phase 12–13: Monarch/Ruler unlock thresholds and event schedule.
-- [ ] Studio place audit: what already exists in the open "Solo Civilization" Roblox Studio window?
+- [x] Studio place audit: place 123540052565365 is an empty baseplate with one SpawnLocation and 0 scripts; full state in `tools/world-foundation/STUDIO-AUDIT.md`.
+- [ ] Before the first playtest: confirm DataStore API access and set the production server size (target 80; Studio shows default 60).
 
 ## Experience questions (answer by playtest)
 - [ ] What is the first-minute hook with no NPC tutorial wall?

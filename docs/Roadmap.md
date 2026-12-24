@@ -12,10 +12,11 @@
 | Nightmare Highschool-style repo structure | ✅ | `README.md`, `CHANGELOG.md`, `CLAUDE.md`, `docs/`, `tools/`, `art/`, `updates/discord/` |
 | Vault updated to Stage 1 + cover banner + canvas cleaned | ✅ | `Solo-Civilization-Vault/` |
 | Phase 1 system spec — World and Survival | ✅ 2026-12-24 | `docs/World-and-Survival.md` |
-| **Next:** Phase 2 system spec — Gathering and Inventory | ⏳ | `docs/Gathering-and-Inventory.md` |
-| **Next:** Studio place audit + first grey-box build + test note | ⏳ | `tools/world-foundation/REPORT.md`, `docs/Implementation-Status.md` |
+| Phase 2 system spec — Gathering and Inventory | ✅ 2026-12-24 | `docs/Gathering-and-Inventory.md` |
+| Studio place audit (read-only) | ✅ 2026-12-24 | `tools/world-foundation/STUDIO-AUDIT.md` |
+| **Next:** first grey-box build (Phase 1) + test note | ⏳ | `tools/world-foundation/REPORT.md`, `docs/Implementation-Status.md` |
 
-**Stage 1 exit:** design gate approved and the Phase 1–2 specs are ready to build. No gameplay code before the Phase 1 spec exists.
+**Stage 1 exit:** Design Gate approved + Phase 1–2 specs written + Studio place audited. All are done. Next: owner review, then the Phase 1 build against tests T01–T16.
 
 ## Development phases (from the master prompt)
 

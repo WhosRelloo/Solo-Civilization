@@ -19,7 +19,7 @@ tags: [hub, solo-civilization]
 
 > [!success] Stage 0 APPROVED · Stage 1 ACTIVE
 > The owner approved the reconnaissance report on **2026-12-24** and opened **Stage 1 — Identity + Design Gate**.
-> **Stage 1 output:** [[05 Design/Design Gate|Design Gate v1.0]] · [[05 Design/Roadmap|Roadmap]] · [[05 Design/Phase 1 - World and Survival|Phase 1 spec]]
+> **Stage 1 output:** [[05 Design/Design Gate|Design Gate v1.0]] · [[05 Design/Roadmap|Roadmap]] · [[05 Design/Phase 1 - World and Survival|Phase 1 spec]] · [[05 Design/Phase 2 - Gathering and Inventory|Phase 2 spec]]
 > **Repo structure:** README, CHANGELOG, CLAUDE.md, docs/, tools/, art/, updates/discord/.
 
 ---
@@ -32,6 +32,7 @@ tags: [hub, solo-civilization]
 | Read the approved Design Gate | [[05 Design/Design Gate]] |
 | See the Stage 1 roadmap and phase tests | [[05 Design/Roadmap]] |
 | Read the Phase 1 spec summary (world and survival) | [[05 Design/Phase 1 - World and Survival]] |
+| Read the Phase 2 spec summary (gathering and inventory) | [[05 Design/Phase 2 - Gathering and Inventory]] |
 | Read the approved Stage 0 report | [[01 Stage 0 Recon/Reconnaissance Report]] |
 | See the game that was open in Roblox | [[01 Stage 0 Recon/Open Game - Generic Mythology Civilization Game]] |
 | Compare every game we studied | [[02 Comparable Games/Comparison Matrix]] |
@@ -92,6 +93,7 @@ tags: [hub, solo-civilization]
 - [[05 Design/Design Gate]] — v1.0: fantasy, pillars, loops, start paths, locked decisions, scope
 - [[05 Design/Roadmap]] — Stage 1 plan + 14 development phases with exit tests
 - [[05 Design/Phase 1 - World and Survival]] — Phase 1 spec summary: spawn, regions, survival stats, year clock, death and respawn, first-minute flow, tests
+- [[05 Design/Phase 2 - Gathering and Inventory]] — Phase 2 spec summary: 259 nodes, tools, inventory, crafting, stations, migration, tests
 
 ### 06 & 99 — Sources and Templates
 - [[06 Sources/Source Library]]

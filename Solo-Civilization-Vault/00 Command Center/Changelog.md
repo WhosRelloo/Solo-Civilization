@@ -7,6 +7,13 @@ tags: [changelog]
 # 🗂 CHANGELOG (vault)
 Newest first. This tracks the **vault**, not the game. Game changes live in the repo `CHANGELOG.md`.
 
+## 2026-12-24 — v0.4.0 — Phase 2 spec + Studio place audit
+
+- 📜 Wrote the Phase 2 system spec: `docs/Gathering-and-Inventory.md` v0.1.0 (259 nodes, hand + 4 tools, 24-slot bag + 6-slot hotbar, Camp Chest, Workbench, Furnace, Campfire cooking, ledger, v1→v2 migration, tests G01–G18).
+- 🧰 Added vault summary [[05 Design/Phase 2 - Gathering and Inventory]].
+- 🔍 Audited the open **Solo Civilization** Studio place read-only (`tools/world-foundation/STUDIO-AUDIT.md`): place 123540052565365, cloud-saved version 3, empty 2048 × 2048 baseplate, one SpawnLocation, empty Terrain, 0 scripts, StreamingEnabled on.
+- 📊 Updated Dashboard, Progress Tracker, Open Questions, Research Log, START HERE, Design Gate, Roadmap, and the Research Map canvas.
+
 ## 2026-12-24 — v0.3.0 — Phase 1 system spec
 
 - 📜 Wrote the Phase 1 system spec: `docs/World-and-Survival.md` v0.1.0 (spawn, 6 map regions, survival stats, year clock/weather, campfire, death and respawn, first-minute chain, server authority/data, UI, performance budget, tests T01–T16).

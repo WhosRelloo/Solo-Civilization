@@ -16,4 +16,4 @@ Each feature gets its own folder, named in kebab-case after the feature (for exa
 - `live/` must match what is in Studio. If Studio changes, update `live/` in the same day.
 - Every `REPORT.md` ends with a **Playable-state audit**: solo, multiplayer, edge cases, mobile, save/reload, permissions, exploit cases, performance.
 - No secrets or API keys in this folder.
-- Nothing is built in Stage 1. This folder holds the convention for the first phase (`tools/world-foundation/`).
+- `tools/world-foundation/STUDIO-AUDIT.md` records the pre-build state of the open **Solo Civilization** Studio place (read-only audit, 2026-12-24). The build folders (`live/`, `pre/`, `checks/`, `REPORT.md`) are created when the Phase 1 build starts.
